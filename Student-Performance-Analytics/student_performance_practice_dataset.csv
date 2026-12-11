@@ -1,0 +1,101 @@
+Student_ID,Student_Name,Gender,Department,Semester,Attendance_Percent,Study_Hours_Per_Week,Assignment_Score,Exam_Score,Result,City
+STU001,Aarav,Male,IT,1,95,5,38,55,Pass,Ahmedabad
+STU002,Vivaan,Male,Computer Science,2,70,9,52,45,Pass,Surat
+STU003,Aditya,Male,Mechanical,3,98,25,46,100,Pass,Vadodara
+STU004,Arjun,Male,Civil,4,57,2,46,36,Fail,Rajkot
+STU005,Reyansh,Male,IT,5,69,18,38,90,Pass,Gandhinagar
+STU006,Krishna,Male,Computer Science,6,67,24,88,79,Pass,Anand
+STU007,Ishaan,Male,Mechanical,1,83,20,70,62,Pass,Ahmedabad
+STU008,Shaurya,Male,Civil,2,65,24,89,85,Pass,Surat
+STU009,Atharv,Male,IT,3,72,6,62,55,Pass,Vadodara
+STU010,Kabir,Male,Computer Science,4,61,4,83,33,Fail,Rajkot
+STU011,Ananya,Female,Mechanical,5,77,13,68,50,Pass,Gandhinagar
+STU012,Diya,Female,Civil,6,84,19,50,84,Pass,Anand
+STU013,Aadhya,Female,IT,1,60,19,72,77,Pass,Ahmedabad
+STU014,Ira,Female,Computer Science,2,91,8,43,44,Pass,Surat
+STU015,Saanvi,Female,Mechanical,3,97,9,72,50,Pass,Vadodara
+STU016,Myra,Female,Civil,4,69,5,83,48,Pass,Rajkot
+STU017,Pari,Female,IT,5,84,22,81,76,Pass,Gandhinagar
+STU018,Kiara,Female,Computer Science,6,78,13,61,65,Pass,Anand
+STU019,Riya,Female,Mechanical,1,99,23,44,81,Pass,Ahmedabad
+STU020,Avni,Female,Civil,2,89,25,66,82,Pass,Surat
+STU021,Rahul,Male,IT,3,84,14,69,86,Pass,Vadodara
+STU022,Priya,Female,Computer Science,4,69,23,76,67,Pass,Rajkot
+STU023,Amit,Male,Mechanical,5,69,3,75,53,Pass,Gandhinagar
+STU024,Neha,Female,Civil,6,72,4,62,50,Pass,Anand
+STU025,Jay,Male,IT,1,68,22,98,87,Pass,Ahmedabad
+STU026,Kavya,Female,Computer Science,2,96,16,53,74,Pass,Surat
+STU027,Rohan,Male,Mechanical,3,63,9,68,64,Pass,Vadodara
+STU028,Meera,Female,Civil,4,92,14,81,67,Pass,Rajkot
+STU029,Kunal,Male,IT,5,63,18,98,58,Pass,Gandhinagar
+STU030,Nisha,Female,Computer Science,6,58,5,54,38,Fail,Anand
+STU031,Aarav,Male,Mechanical,1,98,15,43,80,Pass,Ahmedabad
+STU032,Vivaan,Male,Civil,2,79,21,94,96,Pass,Surat
+STU033,Aditya,Male,IT,3,71,19,36,64,Pass,Vadodara
+STU034,Arjun,Male,Computer Science,4,98,19,69,85,Pass,Rajkot
+STU035,Reyansh,Male,Mechanical,5,62,11,90,50,Pass,Gandhinagar
+STU036,Krishna,Male,Civil,6,84,2,68,62,Pass,Anand
+STU037,Ishaan,Male,IT,1,66,18,48,73,Pass,Ahmedabad
+STU038,Shaurya,Male,Computer Science,2,95,18,60,70,Pass,Surat
+STU039,Atharv,Male,Mechanical,3,78,7,35,57,Pass,Vadodara
+STU040,Kabir,Male,Civil,4,86,2,49,53,Pass,Rajkot
+STU041,Ananya,Female,IT,5,74,9,42,55,Pass,Gandhinagar
+STU042,Diya,Female,Computer Science,6,91,4,45,66,Pass,Anand
+STU043,Aadhya,Female,Mechanical,1,59,19,51,62,Pass,Ahmedabad
+STU044,Ira,Female,Civil,2,97,17,56,76,Pass,Surat
+STU045,Saanvi,Female,IT,3,88,21,89,78,Pass,Vadodara
+STU046,Myra,Female,Computer Science,4,89,25,60,91,Pass,Rajkot
+STU047,Pari,Female,Mechanical,5,80,23,82,94,Pass,Gandhinagar
+STU048,Kiara,Female,Civil,6,88,16,50,71,Pass,Anand
+STU049,Riya,Female,IT,1,69,4,78,30,Fail,Ahmedabad
+STU050,Avni,Female,Computer Science,2,92,19,64,76,Pass,Surat
+STU051,Rahul,Male,Mechanical,3,55,4,42,40,Pass,Vadodara
+STU052,Priya,Female,Civil,4,59,3,77,29,Fail,Rajkot
+STU053,Amit,Male,IT,5,87,9,70,74,Pass,Gandhinagar
+STU054,Neha,Female,Computer Science,6,68,19,51,86,Pass,Anand
+STU055,Jay,Male,Mechanical,1,70,17,87,65,Pass,Ahmedabad
+STU056,Kavya,Female,Civil,2,61,5,90,51,Pass,Surat
+STU057,Rohan,Male,IT,3,82,15,94,56,Pass,Vadodara
+STU058,Meera,Female,Computer Science,4,98,22,47,72,Pass,Rajkot
+STU059,Kunal,Male,Mechanical,5,80,25,78,76,Pass,Gandhinagar
+STU060,Nisha,Female,Civil,6,70,8,59,71,Pass,Anand
+STU061,Aarav,Male,IT,1,83,6,89,48,Pass,Ahmedabad
+STU062,Vivaan,Male,Computer Science,2,72,16,66,56,Pass,Surat
+STU063,Aditya,Male,Mechanical,3,83,19,47,63,Pass,Vadodara
+STU064,Arjun,Male,Civil,4,96,19,36,68,Pass,Rajkot
+STU065,Reyansh,Male,IT,5,70,7,87,66,Pass,Gandhinagar
+STU066,Krishna,Male,Computer Science,6,85,8,86,44,Pass,Anand
+STU067,Ishaan,Male,Mechanical,1,65,14,35,70,Pass,Ahmedabad
+STU068,Shaurya,Male,Civil,2,71,16,71,79,Pass,Surat
+STU069,Atharv,Male,IT,3,99,25,97,84,Pass,Vadodara
+STU070,Kabir,Male,Computer Science,4,67,11,62,45,Pass,Rajkot
+STU071,Ananya,Female,Mechanical,5,92,25,42,93,Pass,Gandhinagar
+STU072,Diya,Female,Civil,6,58,3,96,57,Pass,Anand
+STU073,Aadhya,Female,IT,1,88,7,42,72,Pass,Ahmedabad
+STU074,Ira,Female,Computer Science,2,60,7,43,37,Fail,Surat
+STU075,Saanvi,Female,Mechanical,3,98,9,86,53,Pass,Vadodara
+STU076,Myra,Female,Civil,4,91,9,40,49,Pass,Rajkot
+STU077,Pari,Female,IT,5,81,23,75,83,Pass,Gandhinagar
+STU078,Kiara,Female,Computer Science,6,68,23,75,78,Pass,Anand
+STU079,Riya,Female,Mechanical,1,71,14,51,67,Pass,Ahmedabad
+STU080,Avni,Female,Civil,2,84,12,44,48,Pass,Surat
+STU081,Rahul,Male,IT,3,84,21,47,68,Pass,Vadodara
+STU082,Priya,Female,Computer Science,4,89,8,99,58,Pass,Rajkot
+STU083,Amit,Male,Mechanical,5,63,13,43,59,Pass,Gandhinagar
+STU084,Neha,Female,Civil,6,78,11,55,72,Pass,Anand
+STU085,Jay,Male,IT,1,89,24,73,100,Pass,Ahmedabad
+STU086,Kavya,Female,Computer Science,2,55,23,73,66,Pass,Surat
+STU087,Rohan,Male,Mechanical,3,63,10,49,45,Pass,Vadodara
+STU088,Meera,Female,Civil,4,90,6,69,56,Pass,Rajkot
+STU089,Kunal,Male,IT,5,93,8,78,56,Pass,Gandhinagar
+STU090,Nisha,Female,Computer Science,6,98,22,68,100,Pass,Anand
+STU091,Aarav,Male,Mechanical,1,86,10,41,50,Pass,Ahmedabad
+STU092,Vivaan,Male,Civil,2,95,15,70,58,Pass,Surat
+STU093,Aditya,Male,IT,3,55,12,51,56,Pass,Vadodara
+STU094,Arjun,Male,Computer Science,4,65,25,91,100,Pass,Rajkot
+STU095,Reyansh,Male,Mechanical,5,100,15,36,64,Pass,Gandhinagar
+STU096,Krishna,Male,Civil,6,59,24,54,97,Pass,Anand
+STU097,Ishaan,Male,IT,1,57,13,53,70,Pass,Ahmedabad
+STU098,Shaurya,Male,Computer Science,2,63,3,74,49,Pass,Surat
+STU099,Atharv,Male,Mechanical,3,57,13,61,58,Pass,Vadodara
+STU100,Kabir,Male,Civil,4,97,5,80,73,Pass,Rajkot
